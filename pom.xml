@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>br.com.lcfl.sbd</groupId>
-	<artifactId>app</artifactId>
+	<artifactId>backend-funcionarios-departamentos</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>app</name>
+	<name>backend-funcionarios-departamentos</name>
 	<description>Demo project for Spring Boot</description>
 	<url/>
 	<licenses>

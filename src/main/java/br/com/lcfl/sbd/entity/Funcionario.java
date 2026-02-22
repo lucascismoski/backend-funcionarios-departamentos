@@ -10,8 +10,11 @@ import java.math.BigDecimal;
 @NoArgsConstructor
 @AllArgsConstructor
 @EqualsAndHashCode(onlyExplicitlyIncluded = true)
+@ToString
 @Entity
 @Table(name = "funcionario")
+@NamedQuery(name = "Funcionario.qtdDepenIgualA", query = "from Funcionario f where f.qtdDepen = ?1")
+@NamedNativeQuery(name = "Funcionario.nomeLike", query = "select * from funcionario f where nome like ?1", resultClass = Funcionario.class)
 public class Funcionario {
     @Id
     @EqualsAndHashCode.Include

@@ -1,6 +1,7 @@
 package br.com.lcfl.sbd.service;
 
 import br.com.lcfl.sbd.entity.Departamento;
+import br.com.lcfl.sbd.exception.DepartamentoNotFoundException;
 import br.com.lcfl.sbd.repository.DepartamentoRepository;
 import org.springframework.stereotype.Service;
 
@@ -16,5 +17,10 @@ public class DepartamentoService {
 
     public List<Departamento> listarTodosDepartamentos() {
         return repository.findAll();
+    }
+
+    public Departamento listarPrimeiro() {
+        return repository.findFirstBy()
+                .orElseThrow(DepartamentoNotFoundException::new);
     }
 }
